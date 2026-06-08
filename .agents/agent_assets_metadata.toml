@@ -1,0 +1,44 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "LFBuqwUL0I2bdGKtB88qt"
+uri = "file://artifacts/company-formation/public/images/hero-bg.png"
+type = "image"
+title = "Premium Dubai business center abstract"
+
+[[generated]]
+id = "Nq33y3LDkNc9jzRn3BgkW"
+uri = "file://artifacts/company-formation/public/images/about-image.png"
+type = "image"
+title = "Handshake business agreement gold"
+
+[[generated]]
+id = "WOmMER-KUT3gt6SUjns5G"
+uri = "file://artifacts/company-formation/public/images/hero-bg-premium.png"
+type = "image"
+title = "Cinematic Arab business district"
+
+[[generated]]
+id = "ZsjPfO34vLCqx698fl3YY"
+uri = "file://artifacts/company-formation/public/images/about-premium.png"
+type = "image"
+title = "Luxury modern boardroom"
+
+[[generated]]
+id = "t6jjkGtSKsLWlNj-S-rLi"
+uri = "file://artifacts/company-formation/public/images/testimonial-1.png"
+type = "image"
+title = "Arab businessman headshot"
+
+[[generated]]
+id = "LzHIoEkjvRGfgSt0iSvar"
+uri = "file://artifacts/company-formation/public/images/testimonial-2.png"
+type = "image"
+title = "Arab businesswoman headshot"
+
+[[generated]]
+id = "04751N-ZU0nhCBpB5l3IA"
+uri = "file://artifacts/company-formation/public/images/testimonial-3.png"
+type = "image"
+title = "Distinguished older Arab businessman"
